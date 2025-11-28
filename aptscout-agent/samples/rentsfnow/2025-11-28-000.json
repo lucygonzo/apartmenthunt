@@ -1,0 +1,22 @@
+{
+  "source": "rentsfnow",
+  "timestamp": "2025-11-28T17:15:06.800Z",
+  "index": 0,
+  "listing": {
+    "buildingName": "50 Laguna",
+    "address": "50 Laguna #206, Hayes Valley, San Francisco",
+    "unitNumber": "206",
+    "price": 3195,
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.rentsfnow.com/apartments/rental/50-laguna-206",
+    "images": [
+      "https://cdn.rentcafe.com/dmslivecafe/3/448584/veritas-50-laguna-unit-206-01.jpg"
+    ],
+    "amenities": [],
+    "description": "Hayes Valley apartment: 50 Laguna #206"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.221Z",
+  "index": 2,
+  "listing": {
+    "buildingName": "325 Octavia St",
+    "address": "325 Octavia Street, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 2580,
+    "beds": 0,
+    "baths": 2,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/487530681/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/487530682/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/487530683/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/487530684/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item1234Highly rated14h ago9.4ExcellentVerifiedQuick lookAvalon Hayes Valley325 Octavia Street, San Francisco, CA 94102Garage parking | Balcony | Fitness centerStudio–2 beds1–2 bathsView all fees$2,580–$6,348TourCheck availabilityCallCheck availability"
+  }
+}

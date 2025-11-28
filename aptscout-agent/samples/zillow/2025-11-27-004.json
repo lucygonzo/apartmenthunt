@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-27T21:26:02.225Z",
+  "index": 4,
+  "listing": {
+    "buildingName": "466 Linden St , San Francisco, CA 94102",
+    "address": "466 Linden St #462, San Francisco, CA 94102",
+    "unitNumber": "462",
+    "price": 3295,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 500,
+    "availableDate": null,
+    "postedDate": "2025-11-13",
+    "link": "https://www.zillow.com/homedetails/466-Linden-St-462-San-Francisco-CA-94102/458192876_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/b38e1807f5a59b14bc22101c001adcd9-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/93c917c35520843bbd394ebadb78fff2-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b7bbaeea59b174abd4fa36cb4872e243-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "466 Linden St #462, San Francisco, CA 94102$3,295/mo1 bd1 ba500 sqft - Apartment for rentShow more14 days agoApply instantlySave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 10Request a tour"
+  }
+}

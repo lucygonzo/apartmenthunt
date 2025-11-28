@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.222Z",
+  "index": 7,
+  "listing": {
+    "buildingName": "23 Franklin St",
+    "address": "23 Franklin St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 2800,
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/858727056/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/858727057/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/858727058/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/858727059/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item12343h ago7.9Very goodQuick look23 Franklin St.23 Franklin St, San Francisco, CA 94102On-site laundry | Central heat | Hardwood floor1 bed1 bathView all fees$2,800TourCheck availabilityTourCheck availability"
+  }
+}

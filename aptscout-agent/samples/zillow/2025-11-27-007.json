@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-27T21:26:02.226Z",
+  "index": 7,
+  "listing": {
+    "buildingName": "536 Laguna St",
+    "address": "536 Laguna St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 5100,
+    "beds": 3,
+    "baths": 1,
+    "sqft": 50,
+    "availableDate": null,
+    "postedDate": "2025-11-04",
+    "link": "https://www.zillow.com/homedetails/536-Laguna-St-San-Francisco-CA-94102/457927679_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/b54ec1cd7970fa4f0de8f2c19c61f5eb-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c6e5723a9ef4d4ea33041e7261c23887-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/924da93245296d842e1c29fd3837f50a-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "536 Laguna St, San Francisco, CA 94102$5,100/mo3 bds1 ba1,050 sqft - Apartment for rentShow more23 days agoApply instantlySave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 10Request a tour"
+  }
+}

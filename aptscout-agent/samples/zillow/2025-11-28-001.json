@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-28T17:16:22.495Z",
+  "index": 1,
+  "listing": {
+    "buildingName": "582 Grove St",
+    "address": "Sunny, Charming Hayes Valley Studio! Laundry! Deck! Progressive, 582 Grove St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 2050,
+    "beds": 0,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-19",
+    "link": "https://www.zillow.com",
+    "images": [
+      "https://photos.zillowstatic.com/fp/a3fe0967ffaabcf06c72704bb6b53038-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/50ea7aea49dc998155a3e886c631eb7a-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6b9b214e0e49b25ebda1b3b0e83b7c2e-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "Sunny, Charming Hayes Valley Studio! Laundry! Deck! Progressive, 582 Grove St, San Francisco, CA 94102$2,050+/moStudio 1 ba-- sqft - Apartment for rentShow more9 days agoSave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 12Request a tour"
+  }
+}

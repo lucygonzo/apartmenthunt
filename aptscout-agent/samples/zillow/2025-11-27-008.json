@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-27T21:26:02.226Z",
+  "index": 8,
+  "listing": {
+    "buildingName": "574 Grove St",
+    "address": "574 Grove St #A, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 3795,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 700,
+    "availableDate": null,
+    "postedDate": "2025-11-20",
+    "link": "https://www.zillow.com/homedetails/574-Grove-St-A-San-Francisco-CA-94102/2077706508_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/bd2a8c1a1660a434e2a0e701ba1dd80c-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/33a218d8cb1fb51f7682d42b07c0a584-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5d19d37ce979f4c48b2ba60e398897da-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "574 Grove St #A, San Francisco, CA 94102$3,795/mo1 bd1 ba700 sqft - Apartment for rentShow more7 days agoSave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 16Request a tour"
+  }
+}

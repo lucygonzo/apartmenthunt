@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-27T21:26:02.226Z",
+  "index": 6,
+  "listing": {
+    "buildingName": "802 Hayes St , San Francisco, CA 94117",
+    "address": "802 Hayes St APT 6, San Francisco, CA 94117",
+    "unitNumber": "6",
+    "price": 4200,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 530,
+    "availableDate": null,
+    "postedDate": "2025-10-09",
+    "link": "https://www.zillow.com/homedetails/802-Hayes-St-APT-6-San-Francisco-CA-94117/2094508493_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/fd7df1c50e459131b73715feb0c04181-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e55d07a0da416864a96894f2a35cd4f6-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/b02fe0f7ee0b95ba7a2f09a836a8f4b5-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "802 Hayes St APT 6, San Francisco, CA 94117$4,200/mo1 bd1 ba530 sqft - Apartment for rentShow more49 days agoApply instantlySave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 11Request a tour"
+  }
+}

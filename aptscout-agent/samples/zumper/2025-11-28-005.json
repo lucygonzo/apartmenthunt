@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.222Z",
+  "index": 5,
+  "listing": {
+    "buildingName": null,
+    "address": "Hayes Valley, San Francisco",
+    "unitNumber": null,
+    "price": 5750,
+    "beds": 2,
+    "baths": 2,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/673491910/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/673487230/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/673491912/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/673491908/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item12345d+ agoVerifiedQuick look300 Linden Street #8, San Francisco, CA 94102In-unit laundry | Garage parking | Assigned parking2 beds2 baths$5,750TourCheck availabilityTourCheck availability"
+  }
+}

@@ -1,0 +1,112 @@
+name: AptScout Scraper Schedule
+
+on:
+  schedule:
+    # URL validation: 4:50 AM PT daily (12:50 UTC in winter, 11:50 UTC in summer)
+    # Note: Adjust for DST - PT is UTC-8 in winter, UTC-7 in summer
+    - cron: '50 12 * * *'  # 4:50 AM PT (winter) / 5:50 AM PT (summer)
+    
+    # Incremental scraping: 5:00 AM PT daily (13:00 UTC in winter, 12:00 UTC in summer)
+    - cron: '0 13 * * *'   # 5:00 AM PT (winter) / 6:00 AM PT (summer)
+  
+  # Allow manual trigger
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'Job to run'
+        required: true
+        type: choice
+        options:
+          - validate-urls
+          - incremental-scrape
+          - full-ingestion
+
+jobs:
+  url-validation:
+    name: URL Validation
+    runs-on: ubuntu-latest
+    if: |
+      github.event_name == 'schedule' && github.event.schedule == '50 12 * * *' ||
+      github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'validate-urls'
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: aptscout-agent/package-lock.json
+      
+      - name: Install dependencies
+        working-directory: aptscout-agent
+        run: npm ci
+      
+      - name: Run URL validation
+        working-directory: aptscout-agent
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          WALK_SCORE_API_KEY: ${{ secrets.WALK_SCORE_API_KEY }}
+        run: node scripts/validate-urls-job.js
+
+  incremental-scrape:
+    name: Incremental Scrape
+    runs-on: ubuntu-latest
+    if: |
+      github.event_name == 'schedule' && github.event.schedule == '0 13 * * *' ||
+      github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'incremental-scrape'
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: aptscout-agent/package-lock.json
+      
+      - name: Install dependencies
+        working-directory: aptscout-agent
+        run: npm ci
+      
+      - name: Run incremental scrape
+        working-directory: aptscout-agent
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          WALK_SCORE_API_KEY: ${{ secrets.WALK_SCORE_API_KEY }}
+        run: node scripts/incremental-scrape-job.js
+
+  full-ingestion:
+    name: Full Ingestion
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.job == 'full-ingestion'
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: aptscout-agent/package-lock.json
+      
+      - name: Install dependencies
+        working-directory: aptscout-agent
+        run: npm ci
+      
+      - name: Run full ingestion
+        working-directory: aptscout-agent
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          WALK_SCORE_API_KEY: ${{ secrets.WALK_SCORE_API_KEY }}
+        run: node scripts/full-ingestion.js
+

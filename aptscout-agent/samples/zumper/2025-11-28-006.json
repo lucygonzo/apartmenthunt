@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.222Z",
+  "index": 6,
+  "listing": {
+    "buildingName": "280 Fell St",
+    "address": "280 Fell Street, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 3300,
+    "beds": 2,
+    "baths": 2,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/470465071/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/470465072/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/470465073/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/470465074/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item12343h ago9.3ExcellentQuick look280 Fell Street Apartments280 Fell Street, San Francisco, CA 94102Furnished | Garage parking | On-site laundry1–2 beds1–2 bathsView all fees$3,300–$4,700TourCheck availabilityTourCheck availability"
+  }
+}

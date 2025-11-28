@@ -1,0 +1,45 @@
+{
+  "source": "craigslist",
+  "timestamp": "2025-11-28T17:14:56.663Z",
+  "index": 5,
+  "listing": {
+    "buildingName": "355 FULTON",
+    "address": "STUDIO APT IN HAYES VALLEY 355 FULTON READY TO RENT",
+    "unitNumber": "502",
+    "price": 2945,
+    "beds": 0,
+    "baths": 0,
+    "sqft": 405,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-studio-apt-in-hayes/7898616861.html",
+    "images": [
+      "https://images.craigslist.org/00Y0Y_9WyIGmhaQ6C_0CI0lM_600x450.jpg"
+    ],
+    "amenities": [
+      "pets",
+      "parking",
+      "smoking"
+    ],
+    "description": "QR Code Link to This Post\n            \n        \nSue can help with a swift reply:  show contact info\n\n\nTake a virtual tour: https://my.matterport.com/show/?m=GNCWciJN93M\n\n- Spacious studio with generous closet space.\n- Bathroom with a bathtub and walk-in shower.\n- Compact kitchen featuring sleek stainless-steel appliances, modern gray cabinetry, quartz countertops, and a clean white subway-tile backsplash. Efficient layout with ample storage, a deep undermount sink, and contemporary finishes—perfect for stylish urban living.\n- Beautiful Flooring.\n- In unit washer and dryer for convenience.\n\nLease Terms:\n- Lease Duration: 12 months.\n\nCommunity Amenities\nCourtyard • Common Area Laundry • Gated Entry • Maintenance Support Service • Elevator • Garden Space • Pet Friendly • Online Payment Portal • Resident Support Service • Shared Common Backyard • Storage • Garage\n\nApartment Amenities\nDishwasher (In Select Units) • Walk In Closet (In Select Units) • In-Unit Washer/Dryer (In Select Units)\n\nKey Location Features\n- Easy access to Hayes Valley, Civic Center, and nearby neighborhoods\n- Nearby dining options, trendy cafes, and boutique shops within walking distance\n- Destinations such as the Hayes Valley Shopping District and the San Francisco Public Market for all your shopping needs\n\nText/call Sue to set up a tour:  show contact info\n\n\n\nContact:\nSue call/text :  show contact info\n\nLeasing Agent\nDRE 02187139\nTikTok @suesfleasing\nBrick+Timber",
+    "utilities": null,
+    "latitude": 37.778841,
+    "longitude": -122.422615,
+    "floorLevel": "5",
+    "parkingAvailable": false,
+    "parkingCost": 0,
+    "amenityFee": 0,
+    "petRent": 0,
+    "utilityEstimate": 300,
+    "deposit": null,
+    "leaseTerm": 12,
+    "hasGym": false,
+    "inUnitLaundry": true,
+    "hasPool": false,
+    "hasRooftop": false,
+    "hasElevator": true,
+    "isPetFriendly": true,
+    "hasAc": false,
+    "hasHeat": false
+  }
+}

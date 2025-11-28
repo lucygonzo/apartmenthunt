@@ -1,0 +1,22 @@
+{
+  "source": "apartmentsdotcom",
+  "timestamp": "2025-11-28T17:16:13.719Z",
+  "index": 1,
+  "listing": {
+    "buildingName": "Avalon Hayes Valley",
+    "address": "325 Octavia St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 4945,
+    "beds": 1,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.apartments.com",
+    "images": [
+      "https://images1.apartments.com/i2/NSFJb_s1Bc9UuOY9JmkgGV8KpemHrYOO8GXBHT7Iujg/117/avalon-hayes-valley-san-francisco-ca-building-photo.jpg?p=1"
+    ],
+    "amenities": [],
+    "description": ""
+  }
+}

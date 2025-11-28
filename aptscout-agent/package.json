@@ -1,0 +1,29 @@
+{
+  "name": "aptscout-agent",
+  "version": "1.0.0",
+  "description": "Apartment listing ingestion agent for AptScout",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "scraping",
+    "apartments",
+    "supabase"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.84.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "puppeteer": "^23.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0"
+  }
+}
+

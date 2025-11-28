@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-27T21:26:02.225Z",
+  "index": 5,
+  "listing": {
+    "buildingName": "400 Grove St , San Francisco, CA 94102",
+    "address": "400 Grove St UNIT 203, San Francisco, CA 94102",
+    "unitNumber": "203",
+    "price": 8700,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 28,
+    "availableDate": null,
+    "postedDate": "2025-11-14",
+    "link": "https://www.zillow.com/homedetails/400-Grove-St-UNIT-203-San-Francisco-CA-94102/241585045_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/43227b64c1afe2cef47d3223e57acdbe-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/295ea1dc9128dd4f33c79f616c14c54d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/294568a94f196522f610a7698b9d38d6-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "400 Grove St UNIT 203, San Francisco, CA 94102$8,700/mo2 bds2 ba1,028 sqft - Apartment for rentShow more13 days agoApply instantlySave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 47Request a tour"
+  }
+}

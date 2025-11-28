@@ -1,0 +1,20 @@
+{
+  "source": "greystar",
+  "timestamp": "2025-11-28T17:15:50.916Z",
+  "index": 3,
+  "listing": {
+    "buildingName": "Alchemy",
+    "address": "Alchemy, Hayes Valley, San Francisco",
+    "unitNumber": "A1",
+    "price": 3875,
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.alchemysf.com/lease-now/1-bedroom/a1",
+    "images": [],
+    "amenities": [],
+    "description": "Alchemy - A1 - 1 BR / 1 BA, 650 sq ft"
+  }
+}

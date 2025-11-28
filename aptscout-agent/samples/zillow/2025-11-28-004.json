@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-28T17:16:22.496Z",
+  "index": 4,
+  "listing": {
+    "buildingName": "550 Octavia St -552-558, San Francisco, CA 94102",
+    "address": "550 Octavia St #550-552-558, San Francisco, CA 94102",
+    "unitNumber": "550",
+    "price": 2900,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 500,
+    "availableDate": null,
+    "postedDate": "2025-11-20",
+    "link": "https://www.zillow.com/homedetails/550-Octavia-St-550-552-558-San-Francisco-CA-94102/439143410_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/0dabbe8c96f0218823b5722a2962bdce-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/0e062a4b433235e7df4be0b8a117ca0a-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/30d9ef5dd3e40bd9a77c325527bf48b2-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "550 Octavia St #550-552-558, San Francisco, CA 94102$2,900/mo1 bd1 ba500 sqft - Apartment for rentShow more8 days agoApply instantlySave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 6Request a tour"
+  }
+}

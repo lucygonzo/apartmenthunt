@@ -1,0 +1,20 @@
+{
+  "source": "greystar",
+  "timestamp": "2025-11-27T21:25:38.501Z",
+  "index": 0,
+  "listing": {
+    "buildingName": "Alchemy",
+    "address": "Alchemy, Hayes Valley, San Francisco",
+    "unitNumber": "S2",
+    "price": 3670,
+    "beds": 0,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-27",
+    "link": "https://www.alchemysf.com/lease-now/studio/s2",
+    "images": [],
+    "amenities": [],
+    "description": "Alchemy - S2 - Studio, 453 sq ft"
+  }
+}

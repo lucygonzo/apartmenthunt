@@ -1,0 +1,22 @@
+{
+  "source": "rentsfnow",
+  "timestamp": "2025-11-28T17:15:06.802Z",
+  "index": 5,
+  "listing": {
+    "buildingName": "462",
+    "address": "462 Linden, Hayes Valley, San Francisco",
+    "unitNumber": "Linden",
+    "price": 3395,
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.rentsfnow.com/apartments/rental/462-linden",
+    "images": [
+      "https://www.rentsfnow.com/wp-content/uploads/2025/10/veritas-462-linden-01.jpg"
+    ],
+    "amenities": [],
+    "description": "Hayes Valley apartment: 462 Linden"
+  }
+}

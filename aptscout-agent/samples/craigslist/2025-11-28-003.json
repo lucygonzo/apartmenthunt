@@ -1,0 +1,46 @@
+{
+  "source": "craigslist",
+  "timestamp": "2025-11-28T17:14:56.661Z",
+  "index": 3,
+  "listing": {
+    "buildingName": "15 HERMANN",
+    "address": "15 HERMANN ST",
+    "unitNumber": "305",
+    "price": 3445,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 333,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-hayes-valley-15-hermann/7898619561.html",
+    "images": [
+      "https://images.craigslist.org/00A0A_kgo8OZuMEaR_0CI0lM_600x450.jpg"
+    ],
+    "amenities": [
+      "pets",
+      "laundry",
+      "parking",
+      "smoking"
+    ],
+    "description": "QR Code Link to This Post\n            \n        \nCall or text Sue:  show contact info\n\n\nTake a Virtual Tour: https://my.matterport.com/show/?m=RCtuAnPJzqC\n\nUnit Features:\n- Bright and beautiful 1-bedroom\n- Bathroom with bathtub and shower\n- Kitchen with stainless steel appliances, including dishwasher, refrigerator, and stove\n- Sleek countertop\n- Gorgeous flooring throughout the unit\n\nLease Terms:\n- Lease Duration: 12 months\n\nCommunity Amenities\nCommon Area Laundry • Maintenance Support Service • Gated Entry • Elevator • Pet Friendly • Online Payment Portal • Resident Support Service • Storage\n\nLocation Highlights:\n- Expansive views at the heart of the city.\n- Nestled in the lively Castro District, with a seamless connection to the trendy Mission and stylish Hayes Valley neighborhoods.\n- Streets adorned with chic boutiques, upscale cuisine, avant-garde coffee houses, vibrant nightspots, world-class theater, and a network of transit lines, offering swift access to every corner of the city.\n\nContact:\nSue:  show contact info\n\nLeasing Agent\nDRE 02187139\nwww.rentbt.com\n\n*Check out my Tik Tok for tours:@suecc2\n\n*And if you're possibly not seeing what you're looking for we have plenty of properties and I am delighted to assist!",
+    "utilities": null,
+    "latitude": 37.770839,
+    "longitude": -122.425371,
+    "floorLevel": "3",
+    "parkingAvailable": false,
+    "parkingCost": 0,
+    "amenityFee": 0,
+    "petRent": 0,
+    "utilityEstimate": 300,
+    "deposit": null,
+    "leaseTerm": 12,
+    "hasGym": false,
+    "inUnitLaundry": null,
+    "hasPool": false,
+    "hasRooftop": false,
+    "hasElevator": true,
+    "isPetFriendly": true,
+    "hasAc": false,
+    "hasHeat": true
+  }
+}

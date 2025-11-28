@@ -1,0 +1,22 @@
+{
+  "source": "rentsfnow",
+  "timestamp": "2025-11-27T21:24:54.023Z",
+  "index": 6,
+  "listing": {
+    "buildingName": "250 Fell",
+    "address": "250 Fell #47, Hayes Valley, San Francisco",
+    "unitNumber": "47",
+    "price": 2995,
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-27",
+    "link": "https://www.rentsfnow.com/apartments/rental/250-fell-47",
+    "images": [
+      "https://cdn.rentcafe.com/dmslivecafe/3/869489/veritas-250-fell-unit-47-01.jpg"
+    ],
+    "amenities": [],
+    "description": "Hayes Valley apartment: 250 Fell #47"
+  }
+}

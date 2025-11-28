@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.220Z",
+  "index": 1,
+  "listing": {
+    "buildingName": "345 Fulton St",
+    "address": "345 Fulton Street, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 2595,
+    "beds": 0,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/855541717/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/855541720/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/855541721/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/855541726/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item123415h ago9.4ExcellentVerifiedQuick look345 Fulton345 Fulton Street, San Francisco, CA 94102Elevator | Controlled accessStudio1 bathView all fees$2,595TourCheck availabilityTourCheck availability"
+  }
+}

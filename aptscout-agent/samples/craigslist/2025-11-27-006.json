@@ -1,0 +1,46 @@
+{
+  "source": "craigslist",
+  "timestamp": "2025-11-27T21:24:44.412Z",
+  "index": 6,
+  "listing": {
+    "buildingName": "582 Grove St.",
+    "address": "Sunny, Charming Hayes Valley Studio! Laundry! Deck! PROGRESSIVE",
+    "unitNumber": null,
+    "price": 2050,
+    "beds": 0,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-27",
+    "link": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-sunny-charming-hayes/7898512681.html",
+    "images": [
+      "https://images.craigslist.org/00d0d_agpkhaXacPB_09G07g_600x450.jpg"
+    ],
+    "amenities": [
+      "pets",
+      "laundry",
+      "parking",
+      "smoking"
+    ],
+    "description": "QR Code Link to This Post\n            \n        \n\n    \n      Sunny, Charming Hayes Valley Studio! Laundry! Deck! PROGRESSIVE\n    \n  \n  \n  \nProperty Address\n\n582 Grove Street, #11 | San Francisco, CA 94102\n\n\n  Available: Now\n\n\n\nOffered By\n\nProgressive Property Group, Inc. |  show contact info\n\n\n\n\n\n  Description\n  \n    Bright and airy studio/1 bath apartment in a well maintained, professionally managed building. Located in central Hayes Valley only two blocks from many popular Hayes Valley restaurants, shops and parks. Easy access to 101/280, tech shuttles, and BART. \n\n- The living area has great natural light \n- Extra high ceilings give it a very spacious feeling\n-The bathroom features a tub/shower combo\n-The spacious, kitchen has a gas range, refrigerator and plenty of cabinet space\n-This studio is located on the top floor of a boutique 12-unit building.\n-Shared laundry (in the adjoining building).\n\nTERMS:\n- Available for immediate move in\n- Rent $2,050 per month\n- Security Deposit: one month’s rent\n- 12-month minimum lease\n- Water, trash paid by the Owner\n- Tenant responsible for PG&E and cable/phone/internet\n- No pets (we do adhere to all applicable rental laws)\n- No smoking\n\nFor questions, or to schedule a private showing, please TEXT  show contact info\n\n\nLOCATION: 582 Grove Street @ Laguna Street \n\nCA DRE License # 01905856\nProgressive Property Group\n\n  \n\n  Amenities\n  \n      top floor\n      rent controlied\n      shared laundry\n      no pets\n      Prime Location\n  \n\n  Details\n  \n\n      Beds/Baths: 1.0BA\n\n  \n\n  Rental Terms\n  \n\n    Rent: $2,050.00 \n\n    Available: Now\n    Application Fee: $40.00\n\n  \n\n  Pet Policy\n  \n\n      Cats not allowed\n      Dogs not allowed",
+    "utilities": null,
+    "latitude": 37.777245,
+    "longitude": -122.426169,
+    "floorLevel": null,
+    "parkingAvailable": true,
+    "parkingCost": 20,
+    "amenityFee": 40,
+    "petRent": 0,
+    "utilityEstimate": 300,
+    "deposit": null,
+    "leaseTerm": null,
+    "hasGym": false,
+    "inUnitLaundry": false,
+    "hasPool": false,
+    "hasRooftop": false,
+    "hasElevator": false,
+    "isPetFriendly": false,
+    "hasAc": false,
+    "hasHeat": false
+  }
+}

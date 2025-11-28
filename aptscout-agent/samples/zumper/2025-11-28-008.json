@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.222Z",
+  "index": 8,
+  "listing": {
+    "buildingName": "305 Franklin St",
+    "address": "305 Franklin St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 1995,
+    "beds": 0,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/844379728/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/844379729/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/844379730/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/844379731/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item12342d ago9.2ExcellentQuick look305 Franklin Street305 Franklin St, San Francisco, CA 94102Studio1 bath$1,995–$2,095TourCheck availabilityTourCheck availability"
+  }
+}

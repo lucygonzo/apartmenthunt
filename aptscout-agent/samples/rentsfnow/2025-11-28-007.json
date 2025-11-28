@@ -1,0 +1,22 @@
+{
+  "source": "rentsfnow",
+  "timestamp": "2025-11-28T17:15:06.802Z",
+  "index": 7,
+  "listing": {
+    "buildingName": "72 Gough",
+    "address": "72 Gough #16A, Hayes Valley, San Francisco",
+    "unitNumber": "16A",
+    "price": 1495,
+    "beds": 0,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.rentsfnow.com/apartments/rental/72-gough-16a",
+    "images": [
+      "https://cdn.rentcafe.com/dmslivecafe/2/84458/veritas-72-gough-unit-16a-01.jpg"
+    ],
+    "amenities": [],
+    "description": "Hayes Valley apartment: 72 Gough #16A"
+  }
+}

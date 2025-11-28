@@ -1,0 +1,22 @@
+{
+  "source": "rentsfnow",
+  "timestamp": "2025-11-27T21:24:54.022Z",
+  "index": 1,
+  "listing": {
+    "buildingName": "50 Laguna",
+    "address": "50 Laguna #407, Hayes Valley, San Francisco",
+    "unitNumber": "407",
+    "price": 2695,
+    "beds": 0,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-27",
+    "link": "https://www.rentsfnow.com/apartments/rental/50-laguna-407",
+    "images": [
+      "https://cdn.rentcafe.com/dmslivecafe/3/448584/veritas-50-laguna-staged-unit-407-1.jpg"
+    ],
+    "amenities": [],
+    "description": "Hayes Valley apartment: 50 Laguna #407"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": "craigslist",
+  "timestamp": "2025-11-28T17:14:56.664Z",
+  "index": 9,
+  "listing": {
+    "buildingName": "33 8th",
+    "address": "SOMA two-bedroom apartment near Hayes Valley",
+    "unitNumber": "Street",
+    "price": 3825,
+    "beds": 2,
+    "baths": 1,
+    "sqft": 736,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-soma-two-bedroom/7898501215.html",
+    "images": [
+      "https://images.craigslist.org/01313_8riaNivOtU0_0c6084_600x450.jpg"
+    ],
+    "amenities": [
+      "pets",
+      "laundry",
+      "parking",
+      "air conditioning"
+    ],
+    "description": "QR Code Link to This Post\n            \n        \nThis is a 2 Bedroom, 1 Bath, Approximately 736 Sq. Ft. Follow This Link for More Information:https://greystar.leasehomenow.com/st4pfaCall Now -  show contact info\n x 130OR Text 130 to  show contact info\n to contact our leasing team.33 8Th At Trinity Modern and Timeless Apartment ResidencesCommunity Info:The Trinity Collection is made of four towers designed by award-winning architect Arquitectonica, offering an extraordinary living experience minutes from the San Francisco performing arts district and Hayes Valley. The Piazza Angelo features art galleries starting from our central courtyard and featuring the city’s tallest statue, a 92-foot conceptual statue dubbed Venus.These luxurious apartments redefine contemporary living. Each apartment features exquisite finishes and fixtures, modern kitchens with quartz countertops, and seamlessly integrated modern toned, soft close cabinetry. Our marble bathrooms are enhanced with large mirrors and contemporary storage closet cabinetry making your apartment feel like a retreat.* This unit is a rental unit subject to the San Francisco Rent Ordinance, which limits evictions without just cause, and which states that any waiver by a tenant of their rights under the Rent Ordinance is void as contrary to public policy.* Pursuant to the San Francisco Fair Chance Ordinance, we will consider for housing qualified applicants with arrest and conviction records.Features:‣  Dual-Pane Glass‣  Fire Sprinklers‣  Microwave‣  DishwasherCommunity Amenities:‣  Laundry Facilities‣  Controlled Access‣  One-acre piazza (park in the middle of the community)‣  Elevator‣  Clubhouse‣  High Speed Internet Access‣  On-Site Maintenance‣  Fitness Center‣  Top-floor view deck with fireplace‣  GaragePet Policy:Pets are welcome! Maximum of two pets$500 DepositBreed restrictions apply, please contact leasing officeOffice Hours:Monday-Sunday: 9:00AM-6:00PMTrinity Place 33 8th Street33 8th Street , San Francisco, CA, 94103Floor plans are artist’s rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Prices and availability are subject to change. Base rent is based on monthly frequency. Additional fees may apply, such as but not limited to package delivery, trash, water, amenities, etc. Deposits vary. Please see a representative for details.Greystar California, Inc., Broker License #01525765 DMCA Agent: https://www.greystar.com/terms-of-use#Copyright%20Infringement%20Policy , Disclosures and Licenses: https://www.greystar.com/disclosures-and-licensesEqual Housing Opportunity3tVolckTU",
+    "utilities": null,
+    "latitude": 37.7784,
+    "longitude": -122.414342,
+    "floorLevel": null,
+    "parkingAvailable": true,
+    "parkingCost": 500,
+    "amenityFee": 500,
+    "petRent": 500,
+    "utilityEstimate": 300,
+    "deposit": null,
+    "leaseTerm": null,
+    "hasGym": true,
+    "inUnitLaundry": false,
+    "hasPool": false,
+    "hasRooftop": false,
+    "hasElevator": true,
+    "isPetFriendly": null,
+    "hasAc": false,
+    "hasHeat": false
+  }
+}

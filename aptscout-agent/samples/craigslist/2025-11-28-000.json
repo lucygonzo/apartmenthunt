@@ -1,0 +1,46 @@
+{
+  "source": "craigslist",
+  "timestamp": "2025-11-28T17:14:56.657Z",
+  "index": 0,
+  "listing": {
+    "buildingName": "270 Linden",
+    "address": "Hayes Valley 1BR with Open Layout, Parking & Private Deck",
+    "unitNumber": "St",
+    "price": 3200,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 803,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://sfbay.craigslist.org/sfc/apa/d/san-francisco-hayes-valley-1br-with/7898784545.html",
+    "images": [
+      "https://images.craigslist.org/00F0F_irUCWijkI9Z_0kE0d9_600x450.jpg"
+    ],
+    "amenities": [
+      "pets",
+      "laundry",
+      "parking",
+      "air conditioning"
+    ],
+    "description": "QR Code Link to This Post\n            \n        \nTucked away on a quiet street in Hayes Valley, this bright and well-designed 1-bedroom condo offers comfortable city living in a central location. The home features an open living and dining area with high ceilings, maplewood flooring, a Juliet balcony, and a gas fireplace. The kitchen includes stainless-steel appliances: refrigerator, stove/range, dishwasher, and microwave. There is also in-unit laundry, deeded parking, and a private rear deck with neighborhood views.\nThe property provides easy access to public transportation, BART, Muni, and major routes via Octavia Blvd. The home is close to shops, cafes, galleries, and many popular Hayes Valley restaurants including Absinthe, Rich Table, a Mano, Dumpling Home, and more. Convenient to nearby neighborhoods such as the Financial District, Castro, Marina, Alamo Square, North Beach, and Potrero Hill.",
+    "utilities": null,
+    "latitude": 37.776476,
+    "longitude": -122.422412,
+    "floorLevel": null,
+    "parkingAvailable": true,
+    "parkingCost": 0,
+    "amenityFee": 0,
+    "petRent": 0,
+    "utilityEstimate": 300,
+    "deposit": null,
+    "leaseTerm": null,
+    "hasGym": false,
+    "inUnitLaundry": true,
+    "hasPool": false,
+    "hasRooftop": false,
+    "hasElevator": false,
+    "isPetFriendly": null,
+    "hasAc": false,
+    "hasHeat": false
+  }
+}

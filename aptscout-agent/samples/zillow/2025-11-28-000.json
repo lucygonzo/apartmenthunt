@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-28T17:16:22.494Z",
+  "index": 0,
+  "listing": {
+    "buildingName": "452 Oak St , San Francisco, CA 94102",
+    "address": "452 Oak St #1, San Francisco, CA 94102",
+    "unitNumber": "1",
+    "price": 3700,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 556,
+    "availableDate": null,
+    "postedDate": "2025-11-11",
+    "link": "https://www.zillow.com/homedetails/452-Oak-St-1-San-Francisco-CA-94102/2068933951_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/13244a3353dfab5fa01f4ff3b22487b3-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/41b461f56fc712ef4eed44bd511468d6-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/54a2e5e75c6bb30583d455821aed614f-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "452 Oak St #1, San Francisco, CA 94102$3,700/mo1 bd1 ba556 sqft - Apartment for rentShow more17 days agoApply instantlySave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 16Request a tour"
+  }
+}

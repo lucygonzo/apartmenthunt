@@ -1,0 +1,22 @@
+{
+  "source": "apartmentsdotcom",
+  "timestamp": "2025-11-28T17:16:13.720Z",
+  "index": 4,
+  "listing": {
+    "buildingName": "412 Hayes St, San Francisco, CA 94102",
+    "address": "Hayes Valley, San Francisco",
+    "unitNumber": null,
+    "price": 1400,
+    "beds": 1,
+    "baths": 1,
+    "sqft": 150,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.apartments.com",
+    "images": [
+      "https://images1.apartments.com/i2/QIzl7qf_cgfxajEOgDS7dq8GlppDBLEFppyvKdZsdIc/118/412-hayes-st-san-francisco-ca-building-photo.jpg?p=1"
+    ],
+    "amenities": [],
+    "description": ""
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source": "apartmentsdotcom",
+  "timestamp": "2025-11-28T17:16:13.719Z",
+  "index": 2,
+  "listing": {
+    "buildingName": "188 Octavia",
+    "address": "188 Octavia St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 2450,
+    "beds": 0,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.apartments.com",
+    "images": [
+      "https://images1.apartments.com/i2/Eng_C6O8nD3I0GQUv1ZfNMOA57DEkVuGhrUpoysokXM/117/188-octavia-san-francisco-ca-2-bedroom.jpg?p=1"
+    ],
+    "amenities": [],
+    "description": ""
+  }
+}

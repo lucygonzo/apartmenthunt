@@ -1,0 +1,20 @@
+{
+  "source": "greystar",
+  "timestamp": "2025-11-27T21:25:38.506Z",
+  "index": 6,
+  "listing": {
+    "buildingName": "Alchemy",
+    "address": "Alchemy, Hayes Valley, San Francisco",
+    "unitNumber": "C8",
+    "price": 5725,
+    "beds": 2,
+    "baths": 2,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-27",
+    "link": "https://www.alchemysf.com/lease-now/2-bedroom/c8",
+    "images": [],
+    "amenities": [],
+    "description": "Alchemy - C8 - 2 BR / 2 BA, 1002 sq ft"
+  }
+}

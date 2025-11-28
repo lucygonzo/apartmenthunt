@@ -1,0 +1,25 @@
+{
+  "source": "zumper",
+  "timestamp": "2025-11-28T17:16:02.221Z",
+  "index": 4,
+  "listing": {
+    "buildingName": "24 Franklin Street , San Francisco, CA 94102",
+    "address": "24 Franklin Street #112, San Francisco, CA 94102",
+    "unitNumber": "112",
+    "price": 2900,
+    "beds": 0,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.zumper.com",
+    "images": [
+      "https://img.zumpercdn.com/772361552/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/730964991/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/772361553/1280x960?fit=crop&h=208&w=329",
+      "https://img.zumpercdn.com/772361554/1280x960?fit=crop&h=208&w=329"
+    ],
+    "amenities": [],
+    "description": "Current Item12343D tour2h ago9.4ExcellentVerifiedQuick look24 Franklin Street24 Franklin Street #112, San Francisco, CA 94102In-unit laundry | Furnished | Central heatStudio1 bath$2,900TourCheck availabilityTourCheck availability"
+  }
+}

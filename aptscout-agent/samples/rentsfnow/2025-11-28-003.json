@@ -1,0 +1,22 @@
+{
+  "source": "rentsfnow",
+  "timestamp": "2025-11-28T17:15:06.801Z",
+  "index": 3,
+  "listing": {
+    "buildingName": "345 Fulton",
+    "address": "345 Fulton #26, Hayes Valley, San Francisco",
+    "unitNumber": "26",
+    "price": 2595,
+    "beds": 0,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.rentsfnow.com/apartments/rental/345-fulton-26",
+    "images": [
+      "https://cdn.rentcafe.com/dmslivecafe/3/184118/veritas-345-fulton-staged-unit-26-1a.jpg"
+    ],
+    "amenities": [],
+    "description": "Hayes Valley apartment: 345 Fulton #26"
+  }
+}

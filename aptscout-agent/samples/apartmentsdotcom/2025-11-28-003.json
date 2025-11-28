@@ -1,0 +1,22 @@
+{
+  "source": "apartmentsdotcom",
+  "timestamp": "2025-11-28T17:16:13.720Z",
+  "index": 3,
+  "listing": {
+    "buildingName": "612 Oak St",
+    "address": "612 Oak St, San Francisco, CA 94117",
+    "unitNumber": null,
+    "price": 1605,
+    "beds": 1,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.apartments.com",
+    "images": [
+      "https://images1.apartments.com/i2/6HPkVHwdlUQMgHU7_prmm5-YGwgyvNgJXle8DDRAftE/117/612-oak-st-san-francisco-ca-building-photo.jpg?p=1"
+    ],
+    "amenities": [],
+    "description": ""
+  }
+}

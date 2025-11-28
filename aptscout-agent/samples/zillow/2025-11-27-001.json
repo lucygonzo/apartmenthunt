@@ -1,0 +1,24 @@
+{
+  "source": "zillow",
+  "timestamp": "2025-11-27T21:26:02.224Z",
+  "index": 1,
+  "listing": {
+    "buildingName": "145 Gough St , San Francisco, CA 94102",
+    "address": "145 Gough St APT 5, San Francisco, CA 94102",
+    "unitNumber": "5",
+    "price": 2495,
+    "beds": 1,
+    "baths": 1,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-21",
+    "link": "https://www.zillow.com/homedetails/145-Gough-St-APT-5-San-Francisco-CA-94102/2096807326_zpid/",
+    "images": [
+      "https://photos.zillowstatic.com/fp/48645c7ad39e8d6868506256afa63003-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/163e5148467d8efada59d12209a9ab29-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/11a9cb96b1ac543e731d9932631288ab-p_e.jpg"
+    ],
+    "amenities": [],
+    "description": "145 Gough St APT 5, San Francisco, CA 94102$2,495/mo1 bd1 ba-- sqft - Apartment for rentShow more6 days agoSave this homePrevious photoNext photoUse arrow keys to navigateImage 1 of 10Request a tour"
+  }
+}

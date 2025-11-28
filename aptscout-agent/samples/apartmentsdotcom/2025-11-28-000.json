@@ -1,0 +1,22 @@
+{
+  "source": "apartmentsdotcom",
+  "timestamp": "2025-11-28T17:16:13.718Z",
+  "index": 0,
+  "listing": {
+    "buildingName": "280 Fell Street Apartments",
+    "address": "280 Fell St, San Francisco, CA 94102",
+    "unitNumber": null,
+    "price": 3300,
+    "beds": 1,
+    "baths": 0,
+    "sqft": null,
+    "availableDate": null,
+    "postedDate": "2025-11-28",
+    "link": "https://www.apartments.com",
+    "images": [
+      "https://images1.apartments.com/i2/tDL1xRC85We3xc1q0HjCotV8k_hD7-_b0JX0C9-O_JI/117/280-fell-street-apartments-san-francisco-ca-building-photo.jpg?p=1"
+    ],
+    "amenities": [],
+    "description": ""
+  }
+}
